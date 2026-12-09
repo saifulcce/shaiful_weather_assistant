@@ -32,7 +32,27 @@ $env:GOOGLE_GENAI_USE_VERTEXAI = "FALSE"
 
 Create an API key in [Google AI Studio](https://aistudio.google.com/app/apikey). Keep it private and do not add it to source files.
 
-## Start the assistant
+## Project Structure
+
+weather_assistant_project/
+├── README.md
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── __init__.py
+├── agent.py
+├── orchestrator.py
+├── weather_research_agent.py
+├── temperature_agent.py
+├── advice_agent.py
+├── advice.json
+└── Test/
+    ├── Test-1_Valid City name.docx
+    └── Test-2_Invalid City name.docx
+    
+
+
+## Start the weather assistant
 Run from the project folder:
 ```powershell
 adk web
