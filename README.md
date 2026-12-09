@@ -21,13 +21,12 @@ From the project folder, create and activate a virtual environment, then install
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install google-adk
+python -m pip install -r requirements.txt
 ```
 
 Set your API key in PowerShell for the current terminal session:
 ```powershell
 $env:GOOGLE_API_KEY = "YOUR_AI_STUDIO_API_KEY"
-$env:GOOGLE_GENAI_USE_VERTEXAI = "FALSE"
 ```
 
 Create an API key in [Google AI Studio](https://aistudio.google.com/app/apikey). Keep it private and do not add it to source files.
@@ -57,7 +56,7 @@ Run from the project folder:
 adk web
 ```
 
-Open the local URL printed by ADK, select `weather_assistant`, and enter a city such as `Boston, Massachusetts`. For a terminal chat, use:
+Open the local URL printed by ADK, select `weather_assistant`, and enter a city such as `Toronto, Massachusetts`.
 
 **Workflow:**
 
