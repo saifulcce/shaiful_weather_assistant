@@ -1,4 +1,4 @@
-**Weather Multi-Agent Assistant**
+## Multi-Agent Weather Assistant
 
 A Python weather assistant built with Google's Agent Development Kit (ADK) and Gemini. It asks for a city, researches current weather with Google Search, converts Fahrenheit to Celsius, and formats practical advice using `weather_assistant/advice.json`.
 
