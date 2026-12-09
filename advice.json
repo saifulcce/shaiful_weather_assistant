@@ -1,0 +1,15 @@
+{
+  "location": "{{city}}",
+  "observed_at": "{{observed_at}}",
+  "conditions": "{{conditions}}",
+  "temperature": {
+    "fahrenheit": "{{temperature_f}}",
+    "celsius": "{{temperature_c}}"
+  },
+  "weather_summary": "{{weather_summary}}",
+  "advice": [
+    "{{practical_suggestion_1}}",
+    "{{practical_suggestion_2}}"
+  ],
+  "source": "{{source_url}}"
+}
