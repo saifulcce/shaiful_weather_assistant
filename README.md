@@ -39,3 +39,8 @@ adk web
 ```
 
 Open the local URL printed by ADK, select `weather_assistant`, and enter a city such as `Boston, Massachusetts`. For a terminal chat, use:
+
+**Workflow:**
+<img width="300" height="200" alt="workflow jpg" src="https://github.com/user-attachments/assets/0c284c02-7079-40b7-b551-9f6c90db627f" />
+
+
